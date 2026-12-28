@@ -2,8 +2,6 @@
 
 **Module:** 02 - Variables and Data Types
 
-**Platform:** CodeChef
-
 ## Problem Statement
 
 Relational operators are used to compare two values or variables. They return `1` (true) or `0` (false) depending on the comparison.
