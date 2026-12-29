@@ -1,0 +1,13 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    int a;
+    cin >> a;
+    if (a%5==0 && a%7==0) {
+        cout << "The number is divisible by both 5 & 7" << endl;
+    } else {
+        cout << "The number is not divisible by both 5 & 7" << endl;
+    }
+    return 0;
+}
